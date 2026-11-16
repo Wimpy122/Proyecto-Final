@@ -34,7 +34,7 @@ Sigue estos pasos para ejecutar el proyecto en tu entorno local.
 ### 1. Clonar el repositorio
 Descarga el código fuente a tu máquina:
 ```bash
-git clone https://github.com/Wimpy122/EvaluacionModulo6
+git clone https://github.com/Wimpy122/Proyecto-Final
 cd gestor_tareas
 python -m venv venv
 venv\Scripts\activate
